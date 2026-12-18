@@ -1,0 +1,65 @@
+body{
+    background-color: rgb(247, 246, 215);
+    font-family: 'Unbounded', sans-serif;
+    /* line-height: 1; */
+    text-align: center;
+    color: rgb(110, 30, 59);
+}
+h1{
+    font-family: 'Notable', sans-serif;
+}
+h2{
+    font-family: 'Meie Script', cursive;
+}
+
+.button{
+    border-radius: 50px;
+    color: rgb(247, 246, 215);
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+}
+p{
+    padding-bottom: 0 ;
+    padding-top: 10px;
+}
+
+.btns{
+}
+
+.reg{
+    background-color: rgb(137, 74, 97);
+}
+.log{
+    background-color: rgb(145, 109, 122);
+}
+
+.formsReg{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 20px 30px;
+}
+.formsLog{
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 20px 20%;
+}
+
+.form{
+    padding: 5% 10px;
+    background-color: rgb(206, 219, 239);
+    margin: 30px;
+    
+    
+}
+input{
+    border-radius: 20px;
+    border-color: rgb(228, 228, 228);
+    padding: 5px 20px;
+}
+
+.radio-box{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
