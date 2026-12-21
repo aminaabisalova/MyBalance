@@ -1,14 +1,26 @@
 body{
     background-color: rgb(110, 30, 59);
     font-family: 'Unbounded', sans-serif;
-    text-align: center;
     color: rgb(247, 246, 215);
 }
+main{
+    text-align: center;
+}
+
 h1{
     font-family: 'Notable', sans-serif;
+    font-size: 80px;
+    line-height: 1;
+    margin-left: 30px;
+    margin-top: 10px;
 }
 h2{
     font-family: 'Meie Script', cursive;
+}
+.right{
+    font-size: 60px;
+    margin: -50px 0 0 0;
+    padding-left: 10%;
 }
 .water{
     color: rgb(129, 165, 218);;
@@ -20,8 +32,16 @@ h2{
     text-decoration: none;
     border-radius: 50px;
     background-color: rgb(247, 246, 215);
-    padding: 10px 60px;
+    padding: 20px 100px;
     border: none;
     cursor: pointer;
-    font-size: 30px;
+    font-size: 50px;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin: 10% auto;
+    width: fit-content;
 }

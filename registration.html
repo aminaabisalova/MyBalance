@@ -11,8 +11,9 @@
 </head>
 <body>
     <header>
+        <a href="index.html" class="button back">←</a>
         <h1>Registration</h1>
-        <h2>My balance</h2>
+        <h2 class="rightReg">My balance</h2>
     </header>
     <main>
         <div class="formsReg">
@@ -29,9 +30,11 @@
                 <p>Номер телефона</p><input type="number">
                 <p>Пароль</p><input>
                 <p>Выберите ваш пол</p> 
-                <div class="radio-box"><input type="radio"> <p>Мужчина</p>
-                    <input type="radio"> <p>Женщина</p></div>
-                <a href="" class="button reg" href="MyBalance.html">Завершить</a>
+                <div class="radio-box">
+                    <label><input type="radio" name="gender" value="m"> Мужчина</label>
+                    <label><input type="radio" name="gender" value="f"> Женщина</label>
+                </div>
+                <a href="MyBalance.html" class="button reg">Завершить</a>
             </div>
         </div>
     </main>
