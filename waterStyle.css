@@ -3,6 +3,8 @@ body{
     font-family: 'Unbounded', sans-serif;
     text-align: center;
     color:  rgb(110, 30, 59);
+    margin: 0;
+    min-height: 100vh;
 }
 
 h1{
@@ -15,7 +17,7 @@ h2{
 
 .right{
     font-size: 32px;
-    margin: -10px 0 0 0;
+    margin: -30px 0 0 0;
     text-align: right;
     padding-right: 30%;
 }
@@ -25,37 +27,136 @@ h2{
     color: rgb(247, 246, 215);
     border-radius: 50px;
     background-color: rgb(137, 74, 97);
-    padding: 10px;
+    padding: 10px 15px;
     border: none;
     font-family: 'Unbounded', sans-serif;
     cursor: pointer;
     font-size: 20px;
+    display: inline-block;
 }
 
 .back{
     position: fixed;
     top: 20px;
     left: 20px;
+    background-color: rgb(137, 74, 97);
+    width: 25px;
+    height: 25px;
+    font-size: 22px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 input{
     border-radius: 20px;
     border-color: rgb(228, 228, 228);
     padding: 5px 20px;
+    font-family: inherit;
 }
 
 .container{
     background-color: rgb(206, 219, 239);
     border-radius: 20px;
     margin: 20px 10%;
+    padding: 10px;
 }
 
 .input{
     display: grid;
     grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 10px 20px;
 }
 
 .inp{
     display: flex;
     align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.radio-group label{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+#add-water{
+    display: block;
+    margin: 0 10% 10px auto;
+}
+
+.delete-btn{
+    position: absolute;
+    right: 15px;
+    bottom: 10px;
+    padding: 5px 12px;
+    font-size: 14px;
+    line-height: 1;
+}
+
+.result{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 10px;
+    position: relative;
+    padding-bottom: 45px;
+}
+
+.result-item p{
+    font-size: 14px;
+    margin: 0 0 10px 0;
+}
+
+.result-item h3{
+    font-size: 24px;
+    margin: 0;
+    font-weight: 500;
+}
+
+@media (max-width: 768px){
+    h1{
+        font-size: 32px;
+        margin-top: 60px;
+    }
+    .right{
+        font-size: 22px;
+        padding-right: 10%;
+        margin: -10px 0 0 0;
+    }
+    .back{
+        top: 12px;
+        left: 12px;
+    }
+    .input{
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        padding: 10px;
+    }
+    .input p{
+        font-size: 12px;
+        margin: 0 0 4px 0;
+    }
+    .inp{
+        justify-content: flex-start;
+    }
+    .inp input{
+        width: 100%;
+        max-width: 100%;
+    }
+    .result{
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 5px;
+    }
+    #add-water{
+        margin-right: 5%;
+    }
+    .delete-btn{
+        right: 10px;
+    }
 }

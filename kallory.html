@@ -8,6 +8,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Notable&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Meie+Script&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="kalloryStyle.css">
+    <script src="scriptKBGY.js" defer></script>
 </head>
 <body>
     <header>
@@ -18,14 +19,16 @@
     <main>
         <div class="container">
             <div class="input">
-                <p>Название блюда</p><p>Вес</p>
-                <div class="inp"><input type="text"></div>
-                
-                <div class="inp"><input type="number"><p>Г</p></div>
+                    <p>Название блюда</p>
+                    <p>Вес</p>
+                    <input type="text" id="dish-name">
+                    <div class="inp">
+                        <input type="number" id="dish-weight" min="0">
+                        <span>г</span>
+                    </div>
             </div>
         </div>
-        <button class="button">Добавить</button>
-
+        <button class="button add-btn" id="add-dish">Добавить</button>
     </main>
 </body>
 </html>

@@ -3,6 +3,8 @@ body{
     font-family: 'Unbounded', sans-serif;
     text-align: center;
     color:  rgb(110, 30, 59);
+    margin: 0;
+    min-height: 100vh;
 }
 
 h1{
@@ -12,9 +14,10 @@ h1{
 h2{
     font-family: 'Meie Script', cursive;
 }
+
 .right{
     font-size: 32px;
-    margin: -10px 0 0 0;
+    margin: -30px 0 0 0;
     text-align: right;
     padding-right: 30%;
 }
@@ -24,38 +27,122 @@ h2{
     color: rgb(247, 246, 215);
     border-radius: 50px;
     background-color: rgb(137, 74, 97);
-    padding: 10px;
+    padding: 10px 15px;
     border: none;
     font-family: 'Unbounded', sans-serif;
     cursor: pointer;
     font-size: 20px;
+    display: inline-block;
 }
 
 .back{
     position: fixed;
     top: 20px;
     left: 20px;
-    margin-top: 10px;
-}
+    background-color: rgb(137, 74, 97);
+    width: 25px;
+    height: 25px;
+    font-size: 22px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} 
 
 input{
     border-radius: 20px;
     border-color: rgb(228, 228, 228);
     padding: 5px 20px;
+    font-family: inherit;
+    box-sizing: border-box;
 }
 
 .container{
     background-color: rgb(247, 246, 215);
     border-radius: 20px;
     margin: 20px 10%;
+    padding: 10px;
 }
 
 .input{
     display: grid;
     grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 10px 20px;
 }
 
 .inp{
     display: flex;
     align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+
+#add-dish{
+    display: block;
+    margin: 0 10% 10px auto;
+}
+
+.dish-card{
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr 1fr 1fr;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 25px 50px;
+}
+
+.dish-item{
+    text-align: center;
+}
+
+.dish-item p{
+    margin: 4px 0;
+}
+
+.dish-item h3{
+    margin: 0;
+}
+
+.delete-btn{
+    position: absolute;
+    right: 15px;
+    bottom: 10px;
+    padding: 5px 12px;
+    font-size: 14px;
+    line-height: 1;
+}
+
+@media (max-width: 768px){
+    h1{
+        font-size: 32px;
+        margin-top: 60px;
+    }
+    .right{
+        font-size: 22px;
+        padding-right: 10%;
+        margin: -10px 0 0 0;
+    }
+    .back{
+        top: 12px;
+        left: 12px;
+    }
+    .input{
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        padding: 10px;
+    }
+    .input p{
+        font-size: 12px;
+    }
+    .input input{
+        width: 100%;
+        max-width: 100%;
+    }
+    .dish-card{
+        grid-template-columns: 1fr 1fr;
+    }
+    #add-dish{
+        margin-right: 5%;
+    }
 }
